@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <title>Sucess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Form submitted successfully! Thank you!</h1>
+        <div id="confirmation-box">
+            <!--JS will put data from URL here-->
+            <p id='displayData'></p>
+        </div>
+        <a href="index.html">Go back to homepage</a>
+    </main>
+    <script>
+        // Get the parameters from the URL
+        const params = new URLSearchParams(window.location.search);
+        const name= params.get('name');
+        const email= params.get('email');
+        const message= params.get('message');
+        
+        // Display the data in the confirmation box
+        if (name&&email) {
+            document.querySelector('#displayData').innerHTML= 
+            `Name: ${name}<br>
+            Email: ${email}<br>
+            Message: ${message}`;
+        }
+    </script>
+</body>
+</html>
+
