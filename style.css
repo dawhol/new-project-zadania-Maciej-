@@ -1,0 +1,137 @@
+
+
+/*$bg-color: #f0f0f0;
+body { background-color: $bg-color; }
+*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+nav {
+    background-color: #444;
+    padding: 0.5rem;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+nav li {
+    margin: 0 1rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+section {
+    margin-bottom: 2rem;
+}
+h1, h2 {
+    color: #333;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+button:hover {
+    background-color: #45a049;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+background-color: rgba(0,0,0,0.5);
+}
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+}
+.close-btn {
+    position: absolute; /*to make top and right work*/
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+/* Adding styles for the app wrapper to enable blur effect */
+html {
+    scroll-behavior: smooth;/* Smooth scrolling for anchor links */
+}
+#app-wrapper {
+    transition: filter 0.4s ease;/* Smooth transition for blur effect */
+}
+.active-blur {/* Class to apply blur effect when navigation links are clicked */
+    filter: blur(8px);
+    pointer-events: none;/* Disable interactions when blurred */
+}
+/*spare class for centering new popups*/
+.modal.show-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal.show-flex .modal-content {
+    margin: 0; /* Remove default margin for flex centering */   
+}
+textarea {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+}
